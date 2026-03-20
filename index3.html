@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vedic Kidz Tuition Classes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 55px;
+    background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* HERO (NEW TRADITIONAL BACKGROUND) */
+.hero {
+    height: 70vh;
+    margin-top: 55px;
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        linear-gradient(120deg, rgba(255,215,0,0.2), rgba(255,140,0,0.15)),
+        url('https://images.unsplash.com/photo-1577896851231-70ef18881754');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    box-shadow: inset 0 0 100px rgba(0,0,0,0.9);
+}
+
+.logo {
+    font-size: 50px;
+    font-weight: 700;
+    color: #ffd700;
+    letter-spacing: 3px;
+    text-shadow: 
+        0 0 20px rgba(255,215,0,0.8),
+        0 0 40px rgba(255,140,0,0.6);
+}
+
+.tagline {
+    font-size: 18px;
+    color: #facc15;
+}
+
+/* SECTIONS */
+section {
+    padding: 30px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #ffd700;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    background: rgba(255,215,0,0.15);
+}
+
+/* ABOUT */
+.about p {
+    text-align: center;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+/* WHY CHOOSE US */
+.stack-item {
+    background: linear-gradient(135deg, #ffd700, #ffb300);
+    color: black;
+    margin: 10px auto;
+    padding: 14px;
+    border-radius: 10px;
+    max-width: 550px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.stack-item:hover {
+    transform: scale(1.05);
+}
+
+/* CONTACT */
+.contact p {
+    text-align: center;
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 12px;
+    background: black;
+    font-size: 13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="nav-container">
+        <a href="#about">About</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#classes">Classes</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="logo">VEDIC KIDZ</div>
+    <div class="tagline">Success Begins With Samskar</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About Vedic Kidz</h2>
+
+    <p style="text-align:center; font-size:18px; line-height:1.8;">
+    <span style="color:#ffd700; font-weight:700; font-size:22px;">Vedic Kidz Tuition Classes</span> 
+    is not just a place for learning — it is where <b>young minds are shaped for success</b>.
+</p>
+
+<p style="text-align:center; font-size:16px; line-height:1.8;">
+    We go beyond textbooks by combining <b>modern academic excellence</b> with the power of 
+    <b>Indian traditional values</b>. Through <b>meditation, shlokas, and disciplined learning</b>, 
+    we help students develop <b>focus, confidence, and a strong mindset</b> to excel in every aspect of life.
+</p>
+
+<p style="text-align:center; font-size:16px; line-height:1.8;">
+    With <b>small batches</b>, <b>personal attention</b>, and <b>concept-based teaching</b>, 
+    every child receives the care and guidance they deserve. We don’t just prepare students for exams — 
+    we prepare them for <b>life, leadership, and lifelong success</b>.
+</p>
+
+<p style="text-align:center; font-size:17px; font-weight:600; color:#facc15; margin-top:15px;">
+    ✨ Where Education Meets Values… and Success Begins with Samskar ✨
+</p>
+
+</section>
+
+<!-- SUBJECTS -->
+<section id="subjects">
+    <h2>Subjects</h2>
+    <div class="cards">
+        <div class="card">📘 Mathematics</div>
+        <div class="card">🔬 Science</div>
+        <div class="card">🌍 Social Science</div>
+        <div class="card">📖 English</div>
+        <div class="card">📝 Hindi</div>
+        <div class="card">🗣️ Kannada</div>
+        <div class="card">💻 Computer Basics</div>
+    </div>
+</section>
+
+<!-- CLASSES -->
+<section id="classes">
+    <h2>Classes</h2>
+    <div class="cards">
+        <div class="card">LKG & UKG</div>
+        <div class="card">1st - 5th</div>
+        <div class="card">6th - 8th</div>
+        <div class="card">9th - 10th</div>
+    </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+    <h2>Why Choose Us</h2>
+    <div class="stack-item">Personal Attention</div>
+    <div class="stack-item">Small Batch Size</div>
+    <div class="stack-item">Regular Tests</div>
+    <div class="stack-item">Meditation & Focus Training</div>
+    <div class="stack-item">Shloka & Value Education</div>
+    <div class="stack-item">Conceptual Clarity</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>📞 9886918246</p>
+    <p>📞 8892801165</p>
+    <p>📍 near Basaveshwara park, Beside SLR public school, <p>RPC layout, Vijaynagar, Banglore</p></p>
+</section>
+
+<footer>
+    <p>© 2026 Vedic Kidz Tuition Classes</p>
+</footer>
+
+</body>
+</html>
